@@ -2,6 +2,16 @@ apiVersion: v1
 entries:
   secret-generator:
   - apiVersion: v2
+    appVersion: v0.4.131
+    created: "2026-12-21T07:25:58.72748094Z"
+    description: A Helm chart for https://github.com/sap/secret-generator
+    digest: 115fa7cfad7e8e40518c05491b69e1bdeb87365bc912f5210c883d6a6fa3863c
+    name: secret-generator
+    type: application
+    urls:
+    - https://github.com/SAP/secret-generator-helm/releases/download/0.4.122/secret-generator-0.4.122.tgz
+    version: 0.4.122
+  - apiVersion: v2
     appVersion: v0.4.130
     created: "2026-12-14T07:32:17.104191382Z"
     description: A Helm chart for https://github.com/sap/secret-generator
@@ -1221,4 +1231,4 @@ entries:
     urls:
     - https://github.com/SAP/secret-generator-helm/releases/download/0.4.0/secret-generator-0.4.0.tgz
     version: 0.4.0
-generated: "2026-12-14T07:32:17.103793037Z"
+generated: "2026-12-21T07:25:58.72700121Z"
